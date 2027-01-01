@@ -1,7 +1,7 @@
 # Calculator
 
 <p align="center">
-  <img src="./image.png" width="400" alt="Calculator screenshot"/>
+  <img src="./assets/image.png" width="400" alt="Calculator screenshot"/>
 </p>
 
 Cross-platform calculator with a modern Fluent Design / Acrylic look.
