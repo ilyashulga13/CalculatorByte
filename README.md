@@ -1,15 +1,13 @@
-# Calculator
-
-<p align="center">
-  <img src="./assets/image.png" width="400" alt="Calculator screenshot"/>
-</p>
+# CalculatorByte
 
 Cross-platform calculator with a modern Fluent Design / Acrylic look.
 
+![Calculator screenshot](./assets/image.png)
+
 ## Platforms
 
-- **Windows** — WinUI 3 (C# / XAML)
-- **Android** — .NET MAUI (C# / XAML)
+- **Windows** — WinUI 3 (`Windows/`)
+- **Android** — .NET MAUI (`Android/`)
 
 ## Features
 
@@ -21,19 +19,21 @@ Cross-platform calculator with a modern Fluent Design / Acrylic look.
 
 ## Structure
 
-- `WinUI/` — Windows version (WinUI 3)
-- `MAUI/` — Android and Windows version (.NET MAUI)
+- `Windows/` — WinUI 3 version for Windows
+- `Android/` — .NET MAUI version for Android
 
 ## Build
 
-### WinUI
+### Windows (WinUI 3)
 
 ```powershell
+cd Windows
 dotnet publish -c Release -r win-x64 -p:Platform=x64
 ```
 
-### MAUI (Android APK)
+### Android (.NET MAUI)
 
 ```powershell
+cd Android
 dotnet publish -f net9.0-android -c Release -p:AndroidPackageFormat=apk
 ```

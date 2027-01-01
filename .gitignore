@@ -18,10 +18,10 @@ obj/
 *.pfx
 *.mobileprovision
 
-# Windows / .NET
+# Windows
+*.exe
 *.dll
 *.pdb
-*.exe
 *.cache
 *.log
 
